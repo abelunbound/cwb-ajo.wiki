@@ -42,13 +42,29 @@ xxx
 * Search for "App Engine Admin API" and enable it
 
 ## 3. Install and configure Google Cloud SDK
-xxx
+* Install Google Cloud SDK on your Mac:
+* Authenticate and Set Project:
 
-## 4. Create configuration files
-xxx
+## 4. Deploy your application
+* Test locally with Gunicorn (recommended before deployment):
+<img width="678" alt="Screenshot 2025-03-01 at 16 47 47" src="https://github.com/user-attachments/assets/ba1f243a-df31-4af1-908e-f08fa828a6b4" />
 
-## 5. Deploy your application
-xxx
 
-## 6. Verify deployment and test your app
-xxx
+* Deploy to App Engine:
+<img width="678" alt="Screenshot 2025-03-01 at 16 47 57" src="https://github.com/user-attachments/assets/34e96d4d-28d4-4c51-9ac1-5db2f601d87d" />
+
+When prompted, select a region - choose one closest to your users
+Wait for deployment - this typically takes a few minutes
+
+## 5. Verify deployment and test your app
+* Access your deployed app:
+
+<img width="679" alt="Screenshot 2025-03-01 at 16 48 07" src="https://github.com/user-attachments/assets/91e56e56-64f7-4b50-b7d7-53283e9a64ad" />
+
+This will open your default browser to your application URL, which will be:
+https://YOUR_PROJECT_ID.appspot.com
+
+Monitor your application:
+
+Go to the [App Engine Dashboard](https://console.cloud.google.com/appengine)
+View logs at "App Engine" > "Versions" > "Logs"
