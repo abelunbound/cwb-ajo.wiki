@@ -39,7 +39,26 @@ xxx
 * Search for "App Engine Admin API" and enable it
 
 ## 3. Install and configure Google Cloud SDK
-* Install Google Cloud SDK on your Mac:
+
+a. Download SDK from [Google Cloud SDK ](https://cloud.google.com/sdk/docs/install) 
+
+<img width="854" alt="Screenshot 2025-03-01 at 17 08 33" src="https://github.com/user-attachments/assets/6bb6c049-faee-4c52-8d90-358e9a06d5d7" />
+
+
+b. Unzip/ unpack to this location
+
+<img width="679" alt="Screenshot 2025-03-01 at 16 53 53" src="https://github.com/user-attachments/assets/1000d30a-bd68-4bd4-bfe3-a228281f6545" />
+
+
+c. In Terminal on Mac OS go to directory holding the SDK
+
+<img width="676" alt="Screenshot 2025-03-01 at 16 55 03" src="https://github.com/user-attachments/assets/289f884b-868f-4ba1-96d7-5d07f24691c6" />
+
+
+d. Install the SDK
+<img width="681" alt="Screenshot 2025-03-01 at 16 55 32" src="https://github.com/user-attachments/assets/0e7d2108-fb9c-4242-b200-4a648367d276" />
+
+
 * Authenticate and Set Project:
 
 ## 4. Deploy your application
