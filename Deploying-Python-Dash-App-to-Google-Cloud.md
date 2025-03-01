@@ -41,12 +41,14 @@ xxx
 * Go to "APIs & Services" > "Library"
 * Search for "App Engine Admin API" and enable it
 
-3. Install and configure Google Cloud SDK
-4. Create configuration files
-5. Deploy your application
-6. Verify deployment and test your app
+## 3. Install and configure Google Cloud SDK
+xxx
 
-- enable billing
-- Enable API 
-- Add app.yaml
-- Set up CI/CD
+## 4. Create configuration files
+xxx
+
+## 5. Deploy your application
+xxx
+
+## 6. Verify deployment and test your app
+xxx
