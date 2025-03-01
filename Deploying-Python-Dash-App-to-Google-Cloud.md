@@ -1,6 +1,3 @@
-
-# Overview of the Process
-
 ## 1. Prepare your application for deployment
 **a**. Expose Flask Server: Modify your app.py to expose the Flask server for Gunicorn:
 <img width="690" alt="Screenshot 2025-03-01 at 16 03 38" src="https://github.com/user-attachments/assets/457386e2-291f-4b1e-abea-812be8bf40ff" />
