@@ -80,12 +80,8 @@ j. Check installation
 
 <img width="674" alt="Screenshot 2025-03-01 at 17 13 45" src="https://github.com/user-attachments/assets/9075b320-7834-4b84-b569-d2dfb70d4072" />
 
-
-
-
-
-
 * Authenticate and Set Project:
+
 
 ## 4. Deploy your application
 * Test locally with Gunicorn (recommended before deployment):
