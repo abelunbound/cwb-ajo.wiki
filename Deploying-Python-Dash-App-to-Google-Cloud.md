@@ -42,7 +42,7 @@ b. Unzip/ unpack to this location
 <img width="679" alt="Screenshot 2025-03-01 at 16 53 53" src="https://github.com/user-attachments/assets/1000d30a-bd68-4bd4-bfe3-a228281f6545" />
 
 
-c. In Terminal on Mac OS go to directory holding the SDK
+c. In Terminal on Mac OS go to the directory holding the SDK
 
 <img width="676" alt="Screenshot 2025-03-01 at 16 55 03" src="https://github.com/user-attachments/assets/289f884b-868f-4ba1-96d7-5d07f24691c6" />
 
