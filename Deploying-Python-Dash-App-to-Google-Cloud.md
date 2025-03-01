@@ -14,13 +14,6 @@
 <img width="678" alt="Screenshot 2025-03-01 at 16 15 40" src="https://github.com/user-attachments/assets/d39e24ef-6aa1-482d-b753-550bd7034a16" />
 
 
-
-xxx
-
-xxx
-
-xxx
-
 ## 2. Set up Google Cloud Project
 **a**. Create a Google Cloud Project:
 
@@ -42,8 +35,7 @@ xxx
 
 a. Download SDK from [Google Cloud SDK ](https://cloud.google.com/sdk/docs/install) 
 
-<img width="854" alt="Screenshot 2025-03-01 at 17 08 33" src="https://github.com/user-attachments/assets/6bb6c049-faee-4c52-8d90-358e9a06d5d7" />
-
+<img width="791" alt="Screenshot 2025-03-01 at 17 10 00" src="https://github.com/user-attachments/assets/fdfbf560-7efa-407f-b6cc-cd2a8e5103c1" />
 
 b. Unzip/ unpack to this location
 
@@ -57,6 +49,44 @@ c. In Terminal on Mac OS go to directory holding the SDK
 
 d. Install the SDK
 <img width="681" alt="Screenshot 2025-03-01 at 16 55 32" src="https://github.com/user-attachments/assets/0e7d2108-fb9c-4242-b200-4a648367d276" />
+
+e. Initialise Google Cloud
+
+<img width="674" alt="Screenshot 2025-03-01 at 17 18 56" src="https://github.com/user-attachments/assets/980104c6-2c84-476a-b1ae-38bf62bd4896" />
+
+f. If you get an error message saying "not found", as shown below
+
+<img width="343" alt="Screenshot 2025-03-01 at 17 12 36" src="https://github.com/user-attachments/assets/38d72024-5977-49c5-a784-17c38f59e111" />
+
+g. You'll need to add it to your PATH manually. Open your shell configuration file:
+
+<img width="674" alt="Screenshot 2025-03-01 at 17 12 54" src="https://github.com/user-attachments/assets/49d400ed-cd08-453c-a931-4b33566893c4" />
+
+h. Add the following lines at the end of the file:
+
+<img width="672" alt="Screenshot 2025-03-01 at 17 13 03" src="https://github.com/user-attachments/assets/f8df66da-8e5f-486c-9e43-000b56c1a9c2" />
+
+<img width="187" alt="Screenshot 2025-03-01 at 17 23 30" src="https://github.com/user-attachments/assets/24174ed2-6a67-4af0-9d2d-45cc4368d980" />
+
+
+
+
+i. Reload your shell configuration:
+
+
+<img width="677" alt="Screenshot 2025-03-01 at 17 13 36" src="https://github.com/user-attachments/assets/d5ce554b-ae3a-4e42-b436-55a1b5f976b0" />
+
+
+j. 
+
+
+
+
+<img width="674" alt="Screenshot 2025-03-01 at 17 13 45" src="https://github.com/user-attachments/assets/9075b320-7834-4b84-b569-d2dfb70d4072" />
+
+
+
+
 
 
 * Authenticate and Set Project:
