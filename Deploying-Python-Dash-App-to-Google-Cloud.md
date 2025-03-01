@@ -48,6 +48,8 @@ c. In Terminal on Mac OS go to the directory holding the SDK
 
 
 d. Install the SDK
+
+
 <img width="681" alt="Screenshot 2025-03-01 at 16 55 32" src="https://github.com/user-attachments/assets/0e7d2108-fb9c-4242-b200-4a648367d276" />
 
 e. Initialise Google Cloud
@@ -67,6 +69,8 @@ h. Add the following lines at the end of the file:
 <img width="672" alt="Screenshot 2025-03-01 at 17 13 03" src="https://github.com/user-attachments/assets/f8df66da-8e5f-486c-9e43-000b56c1a9c2" />
 
 h -. Save the file
+
+
 <img width="140" alt="Screenshot 2025-03-01 at 17 23 30" src="https://github.com/user-attachments/assets/24174ed2-6a67-4af0-9d2d-45cc4368d980" />
 
 
