@@ -66,8 +66,7 @@ h. Add the following lines at the end of the file:
 
 <img width="672" alt="Screenshot 2025-03-01 at 17 13 03" src="https://github.com/user-attachments/assets/f8df66da-8e5f-486c-9e43-000b56c1a9c2" />
 
-
-<img width="187" alt="Screenshot 2025-03-01 at 17 23 30" src="https://github.com/user-attachments/assets/24174ed2-6a67-4af0-9d2d-45cc4368d980" />
+<img width="140" alt="Screenshot 2025-03-01 at 17 23 30" src="https://github.com/user-attachments/assets/24174ed2-6a67-4af0-9d2d-45cc4368d980" />
 
 
 
@@ -76,10 +75,7 @@ i. Reload your shell configuration:
 <img width="677" alt="Screenshot 2025-03-01 at 17 13 36" src="https://github.com/user-attachments/assets/d5ce554b-ae3a-4e42-b436-55a1b5f976b0" />
 
 
-j. 
-
-
-
+j. Check installation
 
 <img width="674" alt="Screenshot 2025-03-01 at 17 13 45" src="https://github.com/user-attachments/assets/9075b320-7834-4b84-b569-d2dfb70d4072" />
 
